@@ -1,4 +1,4 @@
-
+(({
 MSG_review by robb_force
 
 This includes a general editing of the text files in Fallout 1 after the Fallout
@@ -136,3 +136,4 @@ MSG_review_01 (2012-10-18) SPECIFIC CHANGES:
 - Removed additional commentary in stat descriptions. (personal preference)
 - Reverted the "Terrible" stat description to the original "V. Bad" as this is how it's described in the manual. (personal preference)
 - Removed references to the SPECIAL system from stat descriptions. The SPECIAL system isn't mentioned in the manual and feels like a behind-the-scenes detail.
+}))
