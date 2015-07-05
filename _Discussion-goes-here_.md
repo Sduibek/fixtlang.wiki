@@ -1,7 +1,7 @@
 Post here any ideas/complaints/suggestions/questions you have regarding the changes that Fallout Fixt makes to the English text & dialog files.
 
-# Heading 1 (first discussion entry goes here)
-Text & words. (Content of first discussion entry goes here)
-## Subheading 1 (if needed/wanted, subheading of entry goes here)
- - Argument point #1
- - Argument point #2
+# Capitalization
+Here's some links to other wikis that talk about capitalization in the Fallout games. These were referenced by robbforce in one of his threads regarding his text changes to Fixt.
+
+ - http://fallout.wikia.com/wiki/Fallout_Wiki:Anti-capitalization_project-part_2
+ - http://fallout.wikia.com/wiki/Forum:Capitalization_refresher
