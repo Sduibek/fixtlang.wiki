@@ -10,3 +10,7 @@
 
 **RATIONALE**: Not 100% of people avoid using contractions; that's a ridiculous assumption. In fact, the vast majority of real people in daily life use a large number of contractions. "Let's", "You're", "It's", etc.
 
+
+## 3. "FEV Virus" - people in real life would probably say it this way, because most people have average-to-poor grammar, but it's simply not correct. FEV stands for Forced Evolutionary Virus. So it would either be said as the full version or simply as "FEV"; no "Virus" tacked onto the end.
+
+The exception to this is Talking Head NPCs. That's up for debate; do we want the text to match the audio even if the audio's wrong, or the text to be correct?
