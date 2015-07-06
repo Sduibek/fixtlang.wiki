@@ -4,7 +4,7 @@
 ## "can not" vs "cannot"
 Cannot should be used in almost all cases. People don't say it with a pause. In fact the vase majority of people would say "can't", but we'll ignore that fact for this section. Writing of dialogue should reflect how people actually talk; people don't say "we can (pause) not enter; it is forbidden" they say "we cannot enter; it is forbidden".
 
-Basically it boils down to this: words get contracted over time (decades or centuries) because it's easier to say them that way. Inserting a pause between words that are often used as a pair can be awkward physically. (Your tongue, etc.) So over time, we omit the pauses/spaces.
+Basically it boils down to this: words get contracted over time (decades or centuries) because it's easier to say them that way. Inserting a pause between words that are often used as a pair can be awkward physically. (Your tongue, etc.) Your brain sees them as a pair, so you have to take a moment to consciously force your mouth to process them as not-a-pair. So over time, we omit the pauses/spaces.
 
 
 ## "all right" vs "alright"
