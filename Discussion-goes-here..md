@@ -1,5 +1,12 @@
 # Post here any ideas/complaints/suggestions/questions you have regarding the changes that Fallout Fixt makes to the English text & dialog files.
 
+
+## "can not" vs "cannot"
+Cannot should be used in almost all cases. People don't say it with a pause. In fact the vase majority of people would say "can't", but we'll ignore that fact for this section. Writing of dialogue should reflect how people actually talk; people don't say "we can (pause) not enter; it is forbidden" they say "we cannot enter; it is forbidden".
+
+Basically it boils down to this: words get contracted over time (decades or centuries) because it's easier to say them that way. Inserting a pause between words that are often used as a pair can be awkward physically. (Your tongue, etc.) So over time, we omit the pauses/spaces.
+
+
 ## "all right" vs "alright"
 *Sduibek's opinion:* This is actually a pretty tough one, but I'm going with the latter, even though it's "not proper English" and "looks uneducated". I have several reasons for this:
  1. According to Google's "Use over time" graph, "alright" has been steadily gaining usage since roughly 1970.
